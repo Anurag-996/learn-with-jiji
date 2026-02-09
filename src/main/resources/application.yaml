@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: learn-with-jiji-backend
+
+  datasource:
+    url: jdbc:postgresql://aws-1-ap-south-1.pooler.supabase.com:5432/postgres
+    username: postgres.<project-ref>
+    password: <DB_PASSWORD>
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
